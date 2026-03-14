@@ -38,15 +38,8 @@ Files:
 ```
 symptom-disease-prediction/
 │
-├── notebook/
-│   └── symptom-based-disease-prediction.ipynb
+├__symptom-based-disease-prediction.ipynb
 │
-├── data/
-│   ├── train.csv
-│   └── test.csv
-│
-├── models/
-│   └── saved_models (optional)
 │
 ├── requirements.txt
 ├── .gitignore
